@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Поход Российской империи на Среднюю Азию и образование Туркестанского генерал-губернаторства</title>
+  <link rel="shortcut icon" href="img/ico.png" type="image/png">
+  <style>
+    :root{
+      --bg: #0f1b2b;        /* фон страницы */
+      --card: #13243a;      /* фон карточек/контейнера */
+      --text: #eaf0f8;      /* основной текст */
+      --muted: #b7c3d6;     /* подписи/вторичный текст */
+      --gold: #d4af37;      /* акцент */
+      --shadow: 0 8px 22px rgba(0,0,0,.35);
+      --good: #51d68a;
+      --bad: #ff6b6b;
+    }
+
+    *{ box-sizing: border-box; }
+    html, body { overflow-x: hidden; }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background: url('./img/BG.png') no-repeat center/cover fixed;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      background-color: var(--bg);
+      color: #fff; padding: 20px; text-align: center; margin-bottom: 20px;
+      border-bottom: 1px solid rgba(212,175,55,.35);
+      position: sticky; top: 0; z-index: 5;
+    }
+    header img { width: 65px; margin-right: 10px; vertical-align: middle; }
+    header h1 { display: inline-block; font-size: 22px; margin: 0; line-height: 1.25; }
+
+    .container { padding: 20px; max-width: 900px; margin: 0 auto; background: var(--card);
+      border-radius: 10px; box-shadow: var(--shadow); }
+
+    p { font-size: 18px; color: var(--text); line-height: 1.6; }
+    ul { margin-left: 20px; font-size: 18px; }
+    ul li { margin: 6px 0; }
+
+    h2 { color: #fff; margin-top: 20px; font-size: 25px; position: relative; }
+    h2::after{ content:""; display:block; height:3px; width:84px; margin-top:8px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent); border-radius:999px; }
+
+    .image-container { text-align: center; margin: 16px 0; }
+    .image-container img { max-width: 100%; height: auto; border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+    .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+    .image-container .caption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; }
+    @media (max-width: 880px){ .grid-2 { grid-template-columns: 1fr; } }
+
+    .card { background:#0f2136; border:1px solid rgba(212,175,55,.18); border-radius:12px; padding:14px; }
+    .callout{
+      border:1px solid rgba(212,175,55,.35);
+      background:#0a1524;
+      border-left:4px solid var(--gold);
+      border-radius:10px;
+      padding:12px 14px;
+      margin:12px 0;
+    }
+    .callout h3{ margin:0 0 6px 0; font-size:18px; color:var(--gold); letter-spacing:.3px; }
+    .muted{ color: var(--muted); font-size: 16px; }
+
+    /* Элементы мини-практикума */
+    .btn{ padding: 10px 14px; background-color: transparent; border-radius: 8px;
+      border: 1px solid var(--gold); color: var(--text); cursor: pointer; transition: .2s ease;
+      display: inline-flex; align-items:center; justify-content:center; white-space: nowrap; }
+    .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+    .btn:focus-visible{ outline: 2px solid var(--gold); outline-offset: 2px; }
+    .form-control{ width:100%; padding:10px 12px; border-radius:8px; border:1px solid rgba(212,175,55,.35);
+      background:#0a1524; color:var(--text); }
+    .q-row{ display:grid; grid-template-columns: minmax(0,1fr) auto; gap:10px; align-items:center; }
+    .q-row > *{ min-width: 0; }
+    .q-feedback{ margin-top:6px; font-size:.95rem; }
+    .ok{ color: var(--good); font-weight:600; }
+    .bad{ color: var(--bad); font-weight:600; }
+
+    /* Адаптив */
+    @media (max-width: 700px){
+      .container{ padding: 16px; }
+      h2{ font-size:22px; }
+      p, ul{ font-size: 17px; }
+      .q-row{ grid-template-columns: 1fr; }
+      .btn{ width:100%; }
+    }
+
+    footer { text-align: center; padding: 10px; background-color: var(--bg); color: #fff;
+      margin-top: 20px; border-top: 1px solid rgba(212,175,55,.35); }
+
+    /* Плавное появление секций при скролле */
+    section{ will-change: transform, opacity; }
+    .reveal{ opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .6s ease; }
+    .reveal.inview{ opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+    <h1>1.3.Экспансия имперской России в Среднюю Азию и образование Туркестанского генерал-губернаторства</h1>
+  </header>
+
+  <div class="container">
+
+
+    <section>
+      <h2>Завоевание северных территорий Кокандского ханства</h2>
+      <p>После указа императора Александра II о продолжении завоевания Кокандского ханства (1859) боевые действия усилились. Одной из ключевых задач было взятие Ташкента. Опорным пунктом для действий стала крепость Ак-Мечеть.</p>
+      <p>Первая попытка захвата крепости в 1852 году провалилась. В 1853 году была предпринята вторая попытка: на протяжении двадцати дней <strong>около 400 защитников</strong> противостояли <strong>трёхтысячному</strong> войску. Силы были неравны, и крепость пала; её переименовали в <em>форт Перовский</em>.</p>
+      <div class="image-container">
+        <img src="./img/K1.png" alt="Руины крепости Ак-Мечеть и комендант Якуб-бек">
+        <div class="caption">Ак-Мечеть после боёв; комендант крепости Якуб-бек</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Поход на Ташкент (1864)</h2>
+      <p>В 1864 году свыше трёх тысяч солдат двинулись на Ташкент по двум направлениям: со стороны <em>форта Перовского (Оренбург)</em> и города <em>Верный (Алматы)</em>. Сначала была взята крепость <strong>Аулие-Ата</strong> (Джамбул; ныне Тараз).</p>
+      <div class="callout">
+        <h3>Для информации</h3>
+        <p>Обороной городов Туркестан и Чимкент руководил <strong>амирлашкар Аликули (Алимкул)</strong>. Войска Российской империи, вооружённые современными ружьями, заняли Туркестан и начали готовиться к осаде Ташкента, окружённого <strong>20-километровой стеной</strong>. Руководить действиями был назначен <strong>Михаил Черняев</strong>.</p>
+      </div>
+      <p>Осенью 1864 года был взят Чимкент, а захваченные опорные пункты образовали <strong>Ново-Кокандскую линию</strong>.</p>
+      <div class="callout">
+        <h3>Линии укреплений</h3>
+        <p><strong>Сырдарьинская линия:</strong> от крепости Раим до форта Перовского.</p>
+        <p><strong>Сибирская линия:</strong> от Семипалатинска до Верного.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Ташкент в XIX веке</h2>
+      <div class="callout">
+        <h3>Знаете ли вы?</h3>
+        <p>Во второй половине XIX века у Ташкента было 12 ворот: <em>Лабзак, Тахтапуль, Карасарой, Сагбан, Чигатай, Кукча, Самарканд, Камалон, Бешагач, Куймас, Коканд, Кашгар</em>. Город делился на четыре <em>даха</em>: Бешагач, Кукча, Себзар, Шайхантахур.</p>
+      </div>
+      <div class="image-container">
+        <img src="./img/K2.png" alt="Ташкент XIX века — карта старого города">
+        <div class="caption">Карта старого Ташкента: Бешагач, Кукча, Себзар, Шайхантахур</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Осада и взятие Ташкента (1864–1865)</h2>
+      <p><strong>1 октября 1864</strong> года М. Черняев предпринял первую попытку штурма Ташкента, но был вынужден отступить к Чимкенту. В конце апреля <strong>1865</strong> года войска подошли к крепости <strong>Ниязбек</strong> на левом берегу Чирчика. После артобстрела и разрушения стен крепость пала; разрушением плотины на Чирчике Ташкент был лишён водоснабжения.</p>
+      <div class="callout">
+        <h3>Для информации</h3>
+        <p>Несмотря на прекращение подачи воды, сарбазы и горожане возводили баррикады в махаллях. Главные бои шли от ворот Камалон к рынку Хадра. После гибели амирлашкара Аликули оборона ослабла; войска Бухары пришли поздно. В июне 1865 года город был взят.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>После взятия города</h2>
+      <p>Чтобы оправдать захват, М. Черняев собрал аксакалов четырёх даха и вынудил подписать обращение к императору о «добровольной сдаче» города. Несогласные — Салихбек дадхо, Абулкасым ишан и казикалян Хакимходжа — были сосланы в Сибирь.</p>
+      <p>В 1865 создана <strong>Туркестанская область</strong> (военный губернатор — <strong>М. Черняев</strong>), в 1867 — <strong>Туркестанское генерал-губернаторство</strong> и <strong>Туркестанский военный округ</strong> (центр — Ташкент; генерал-губернатор — <strong>Кауфман</strong>).</p>
+      <div class="image-container">
+        <img src="./img/K3.png" alt="Ключи от 12 ворот Ташкента, сданные Черняеву">
+        <div class="caption">Ключи от всех 12 ворот, переданные городскими аксакалами</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Административные преобразования (1865–1867)</h2>
+      <div class="grid-2">
+        <div class="card">
+          <p><strong>1865:</strong> создана Туркестанская область.</p>
+          <p><strong>1867:</strong> образовано <strong>Туркестанское генерал-губернаторство</strong> и учреждён <strong>Туркестанский военный округ</strong>. Центр — <strong>Ташкент</strong>. Генерал-губернатор — <strong>Кауфман</strong>.</p>
+        </div>
+        <div class="card">
+          <p><strong>Структура поначалу:</strong></p>
+          <ul>
+            <li><strong>Сырдарьинская область</strong> (центр — Ташкент) — земли Туркестанской области (1865) и северные районы Кокандского ханства.</li>
+            <li><strong>Семиреченская область</strong> (центр — Верный) — территории вокруг Сергиополя, Копала, Олатавска и часть бывшей Туркестанской области.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Мини-практикум ===== -->
+    <section id="quiz">
+      <h2>Мини-практикум: факты и термины</h2>
+      <div class="card">
+
+        <div class="q-item">
+          <p><strong>1.</strong> В каком году была захвачена крепость <span class="kbd">Ак-Мечеть</span> (переименована в форт Перовский)?</p>
+          <div class="q-row">
+            <input id="q1" type="text" inputmode="numeric" placeholder="Например: 1853" class="form-control">
+            <button class="btn" onclick="checkQ1()">Проверить</button>
+          </div>
+          <div id="q1fb" class="q-feedback"></div>
+        </div>
+
+        <hr style="border:none; height:1px; background:linear-gradient(90deg, transparent, rgba(212,175,55,.6), transparent); margin:12px 0;">
+
+        <div class="q-item">
+          <p><strong>2.</strong> Кто руководил обороной Туркестана и Чимкента?</p>
+          <div class="q-row">
+            <select id="q2" class="form-control">
+              <option value="">— выберите —</option>
+              <option value="alikuli">Аликули (Алимкул)</option>
+              <option value="chernyaev">Михаил Черняев</option>
+              <option value="yakub">Якуб-бек</option>
+            </select>
+            <button class="btn" onclick="checkQ2()">Проверить</button>
+          </div>
+          <div id="q2fb" class="q-feedback"></div>
+        </div>
+
+        <hr style="border:none; height:1px; background:linear-gradient(90deg, transparent, rgba(212,175,55,.6), transparent); margin:12px 0;">
+
+        <div class="q-item">
+          <p><strong>3.</strong> Какиe две линии укреплений были оформлены осенью 1864 года?</p>
+          <div class="q-row">
+            <select id="q3" class="form-control">
+              <option value="">— выберите —</option>
+              <option value="syr_sib">Сырдарьинская и Сибирская</option>
+              <option value="amu_zer">Амударьинская и Зеравшанская</option>
+              <option value="kav_prim">Кавказская и Приморская</option>
+            </select>
+            <button class="btn" onclick="checkQ3()">Проверить</button>
+          </div>
+          <div id="q3fb" class="q-feedback"></div>
+        </div>
+
+      </div>
+      <p class="muted" style="margin-top:10px;">Подсказка: см. разделы «Поход на Ташкент (1864)» и «Линии укреплений».</p>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2025–2026 Блочный проект GPT/Leader — «Поход Российской империи и Туркестанское генерал-губернаторство»
+  </footer>
+
+  <script>
+    // Проверки мини-практикума
+    function checkQ1(){
+      const val = (document.getElementById('q1').value || '').trim();
+      const fb = document.getElementById('q1fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Введите год.</span>'; return; }
+      const correct = '1853';
+      if(val === correct){
+        fb.innerHTML = '<span class="ok">Верно!</span> Ак-Мечеть была взята в <strong>1853</strong> году (позже — форт Перовский).';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Подумайте о второй осаде после неудачи 1852 года.';
+      }
+    }
+    function checkQ2(){
+      const val = document.getElementById('q2').value;
+      const fb = document.getElementById('q2fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Сделайте выбор.</span>'; return; }
+      if(val === 'alikuli'){
+        fb.innerHTML = '<span class="ok">Верно!</span> Амирлашкар <strong>Аликули (Алимкул)</strong> руководил обороной.';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Подсказка: руководил обороной командующий войсками Кокандского ханства.';
+      }
+    }
+    function checkQ3(){
+      const val = document.getElementById('q3').value;
+      const fb = document.getElementById('q3fb');
+      if(!val){ fb.innerHTML = '<span class="bad">Сделайте выбор.</span>'; return; }
+      if(val === 'syr_sib'){
+        fb.innerHTML = '<span class="ok">Верно!</span> Это <strong>Сырдарьинская</strong> и <strong>Сибирская</strong> линии укреплений.';
+      } else {
+        fb.innerHTML = '<span class="bad">Неверно.</span> Вспомните укрепления от Раима до Перовского и от Семипалатинска до Верного.';
+      }
+    }
+
+    // Плавное появление секций при скролле
+    const sections = Array.from(document.querySelectorAll('section'));
+    sections.forEach(s => s.classList.add('reveal'));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if(e.isIntersecting){ e.target.classList.add('inview'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -5% 0px' });
+    sections.forEach(s => io.observe(s));
+  </script>
+</body>
+</html>
+
+
+
